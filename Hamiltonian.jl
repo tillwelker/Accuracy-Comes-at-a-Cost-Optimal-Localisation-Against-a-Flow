@@ -1,3 +1,5 @@
+# This code reproduces the Hamiltonian Trajectory shown in the Appendix of the paper "Accuracy Comes at a Cost: Optimal Localisation Against a Flow"
+
 using Pkg
 Pkg.activate("fresh_env", shared=true)
 Pkg.add("DifferentialEquations")
